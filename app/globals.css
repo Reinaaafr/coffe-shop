@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #00462e;
+  --color-primary-container: #006041;
+  --color-on-primary: #ffffff;
+  --color-surface: #fbf9f6;
+  --color-surface-container-highest: #e4e2df;
+  --color-surface-container-low: #f5f3f0;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #1b1c1a;
+  --color-secondary-container: #dbe796;
+  --color-outline-variant: #bec9c1;
+
+  --font-sans: var(--font-jakarta), sans-serif;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+}
+
+/* Enforcing the "No-Line" Rule as a utility class fallback */
+.no-line {
+  border: none !important;
+  outline: none !important;
+}
